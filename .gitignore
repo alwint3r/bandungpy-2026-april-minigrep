@@ -9,3 +9,4 @@ benchmark_test
 minigrep.dist
 minigrep.build
 minigrep-nuitka
+*.spec
