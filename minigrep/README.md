@@ -13,7 +13,7 @@ This tool demonstrates two key aspects of Python compilation:
 
 ```bash
 cd minigrep
-uv venv --python 3.13
+uv venv --python 3.12
 uv pip install -e . --group dev
 ```
 

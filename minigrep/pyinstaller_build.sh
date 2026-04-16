@@ -10,7 +10,7 @@ rm -rf build dist *.spec
 
 # Build with PyInstaller
 uv run pyinstaller \
-  --onefile \
+	--onefile \
   --name minigrep-pyinstaller \
   --add-data "data:." \
   --hidden-import rich \
