@@ -67,6 +67,14 @@ uv run minigrep -C 3 "error" ./logs
 ./minigrep-nuitka.dist/minigrep-nuitka "pattern" ./path
 ```
 
+### Clean
+
+```bash
+./clean.sh
+```
+
+Removes generated build directories, packaged binaries, `*.spec` files, `__pycache__` folders, and `.pyc` files.
+
 ## Benchmarking
 
 ```bash

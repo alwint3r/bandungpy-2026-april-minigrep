@@ -6,7 +6,7 @@ set -e
 echo "Building minigrep with PyInstaller..."
 
 # Clean previous build
-rm -rf build dist *.spec
+./clean.sh
 
 # Build with PyInstaller
 uv run pyinstaller \

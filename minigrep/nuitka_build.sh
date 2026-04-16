@@ -6,7 +6,7 @@ set -e
 echo "Building minigrep with Nuitka..."
 
 # Clean previous build
-rm -rf minigrep-nuitka.build minigrep-nuitka.dist minigrep-nuitka.onefile-build
+./clean.sh
 
 # Build with Nuitka
 uv run nuitka \
